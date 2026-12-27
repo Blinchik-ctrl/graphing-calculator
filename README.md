@@ -21,4 +21,4 @@ python __main__.py
 - `__main__.py`: программа (PyQt6, PyQtGraph, NumPy)
 - `tz`: техническое задание
 - `explanatory note`: пояснительная записка
-- презентация проекта
+- `presentation.pptx`: презентация проекта
